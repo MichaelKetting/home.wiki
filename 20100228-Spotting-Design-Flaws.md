@@ -23,4 +23,4 @@ Michael
 
 ## Comments
 ### Fabian Schmied - March 17th, 2010 at 08:58
-That post made me think: What are the costs of _not_ performing pair programming? Started as a comment, became a blog post: http://www.re-motion.org/blogs/mix/archive/2010/03/17/justifying-the-costs-of-not-pair-programming.aspx 🙂
+That post made me think: What are the costs of _not_ performing pair programming? Started as a comment, became a blog post: [Justifying the costs of not pair programming](20100317-justifying-the-costs-of-not-pair-programming) 🙂
